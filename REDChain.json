@@ -1,0 +1,386 @@
+{
+    "GENESISBLOCK": {
+        "transactions": {
+            "3e8a6594b7c6b9a270c69f1a779c9c5c96fffde31032ec99bd646f74cd5ca13d": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "4.444",
+                "timestamp": "09/12/2022, 23:21:06"
+            },
+            "96c11063abbeed251782b15c6fad5c799a6d8c3df2f6da1a3a0ee4118878c80e": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "2.2222",
+                "timestamp": "09/12/2022, 23:21:48"
+            },
+            "74e3e162efb7134b8a00983fa927a3bf6330b5fc3c488f54421cd5eedad6b1bd": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "1.1111",
+                "timestamp": "09/12/2022, 23:22:23"
+            },
+            "bb7657f37fb6259ce13891bd6acd4c33ad39d2a6defe06f45f1104f8beeac0d5": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "6.666",
+                "timestamp": "09/12/2022, 23:22:47"
+            },
+            "ea3f82d32c46f5b8bb15b038f16eb65641c5861bc54fbab14370a62e1ef1d3c8": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "1.12345",
+                "timestamp": "09/12/2022, 23:23:17"
+            }
+        },
+        "blockInception": "2022-09-12 00:54:15.948495",
+        "blockSigned": "09/12/2022, 23:23:44",
+        "hashCode": "08ea7fa9739dd33afd20cf4d3dd5a8ef8a2f224ea9c23dcc4138802d85c9b0d0",
+        "previousHash": "genesishash",
+        "nonce": "1",
+        "count": 5
+    },
+    "16cf0da58a06342b2df783cba6200558e0cf4249711b8627972ef2fc6e18cbf9": {
+        "transactions": {
+            "a943e7af4ebf8d8f536b08d2af1d86220524bcec5f8ef4481c04ca93b1431f8f": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "3.21",
+                "timestamp": "09/12/2022, 23:23:39"
+            },
+            "3aeebada64dfa11b8bfe73b53e48db8d307160744b129f7eaa377c8ea9f0c5e3": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "1.3579",
+                "timestamp": "09/12/2022, 23:24:19"
+            },
+            "e6eb9017227f7ef50bcb368d43a418d5ff6c0fade2ee24f90548983738053d43": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "1.00002",
+                "timestamp": "09/12/2022, 23:25:12"
+            },
+            "aa1fa36d2a1c78aa26abed773220accbefccb5eebeb00ca61f60b09a9f05984a": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "1.0007",
+                "timestamp": "09/12/2022, 23:25:35"
+            },
+            "20c24bf20638fe72d602586f82d969a98558007b713707aa80aeaccea3b366bc": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "1.2222",
+                "timestamp": "09/12/2022, 23:27:58"
+            }
+        },
+        "blockInception": "09/12/2022, 23:23:44",
+        "blockSigned": "09/12/2022, 23:29:07",
+        "hashCode": "04a793aa14712c08aa3fb1ed9280eac0988bca4bff33afe95c10e56a80828f5a",
+        "previousHash": "08ea7fa9739dd33afd20cf4d3dd5a8ef8a2f224ea9c23dcc4138802d85c9b0d0",
+        "nonce": "7",
+        "count": 5
+    },
+    "9bf2037dd7b914101ce316c826089bf6aeaa21d97c50c811259c478e27345618": {
+        "transactions": {
+            "9e9ded3e76ca8cd3f2cf9cf3cc85e180cec3371539003c24aebd67a62373fb20": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "1.01010101",
+                "timestamp": "09/12/2022, 23:29:02"
+            },
+            "2cf41607b9b624b0c2993a0b66638b9dfd1fb6a30dc0fca277200b497738d31d": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "3.030303",
+                "timestamp": "09/12/2022, 23:31:13"
+            },
+            "e842263194f65559c65605049271432bb20a4344a09c8980725d5fef10f0499e": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "neo",
+                "receiver_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "amount": ".05",
+                "timestamp": "09/13/2022, 00:09:34"
+            },
+            "b30ba80d21b097b5425e66e9bc9658fe273375bbff5edc3ac5673f4f4eef628c": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "neo",
+                "receiver_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "amount": ".333",
+                "timestamp": "09/13/2022, 00:10:25"
+            },
+            "639396b0d00b109e25c7f9fa251cf9412f3b9ef353fc56b72940502048f5eb3c": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "neo",
+                "receiver_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "amount": ".2222",
+                "timestamp": "09/13/2022, 00:10:46"
+            }
+        },
+        "blockInception": "09/12/2022, 23:29:07",
+        "blockSigned": "09/13/2022, 00:11:32",
+        "hashCode": "0cd2e58cd4ff22b793ebd1b6381d9cf13d3413d83f3978d336e2367e8fd12638",
+        "previousHash": "04a793aa14712c08aa3fb1ed9280eac0988bca4bff33afe95c10e56a80828f5a",
+        "nonce": "15",
+        "count": 5
+    },
+    "8f8850f1d5a90f761021c7035a02171acd8c701afe249660496d1a31db68cd9f": {
+        "transactions": {
+            "ab575927086f49b00293d62815dc1677b3ed57508df94ef9011fbfb2b81ecf86": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "neo",
+                "receiver_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "amount": ".55555",
+                "timestamp": "09/13/2022, 00:11:27"
+            },
+            "a7a4995562319537efb03848474160c5130c1518909c1853a6953a78761e2d37": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "3",
+                "timestamp": "03/20/2023, 23:08:09"
+            },
+            "08f966b21d453fe781ddb0f782fdbb0367ff38cdd811866d40ce256faa324847": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "10",
+                "timestamp": "03/20/2023, 23:08:49"
+            },
+            "ebd751b3df19b9da20fb79206fa27c6140e5f46f6cec10b94c7903dc6196364c": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "2",
+                "timestamp": "03/20/2023, 23:09:16"
+            },
+            "4248d56e417fddbec7d822e033b44bf94b1f833e514ff8f9a2e9dff708cf11d3": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "neo",
+                "receiver_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "amount": "12",
+                "timestamp": "03/20/2023, 23:10:05"
+            }
+        },
+        "blockInception": "09/13/2022, 00:11:32",
+        "blockSigned": "03/20/2023, 23:11:07",
+        "hashCode": "030e05c2d3233f120848b7599f4a61648a9d9af7973ff1af190317396010d77c",
+        "previousHash": "0cd2e58cd4ff22b793ebd1b6381d9cf13d3413d83f3978d336e2367e8fd12638",
+        "nonce": "27",
+        "count": 5
+    },
+    "c2a04c40cdf1a53cbe11282bae2fb759544c2b96c6a495d1fe5fad7e7445a141": {
+        "transactions": {
+            "bc671a013f9d4ebfcde416603d6b0fbb410796dc50bdce6a09df9080fdd6dedc": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "neo",
+                "receiver_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "amount": "2",
+                "timestamp": "03/20/2023, 23:11:07"
+            },
+            "ebb8ee44cae08bffa7e7ca08e1055f07ed60e8171c741e627c21d4c2c35d481c": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "4",
+                "timestamp": "03/20/2023, 23:15:26"
+            },
+            "570c27e403627a88ef08f2d710a6070f418dd987836cb271a576c9d2e573ffce": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "3",
+                "timestamp": "03/20/2023, 23:21:44"
+            },
+            "58977f6a4ed7fc6bb34b9131e9ba72669abaab0b432b6284603710958ea97694": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "1.5",
+                "timestamp": "03/20/2023, 23:21:59"
+            },
+            "31f984c4d0bcbc17c38773aa759652804f522f08ea108e934c9ba4a246d69d16": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "4",
+                "timestamp": "03/20/2023, 23:22:13"
+            }
+        },
+        "blockInception": "03/20/2023, 23:11:07",
+        "blockSigned": "03/20/2023, 23:22:32",
+        "hashCode": "057ad4a795840043374cf3dc231b3264c8a909b087b028a44b628e0153ab94de",
+        "previousHash": "030e05c2d3233f120848b7599f4a61648a9d9af7973ff1af190317396010d77c",
+        "nonce": "26",
+        "count": 5
+    },
+    "850681bdd10f1789d249798787b753ef0d1172ee9aac59228a20f0216bb40130": {
+        "transactions": {
+            "b1a196b137e429e27375577fae1d48bdd1bc9abf682e1d96853822aeba6a8337": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": "2.2",
+                "timestamp": "03/20/2023, 23:22:32"
+            },
+            "9cd4e264bf18e3351b84595c84173f120ccfa2ea81b857a10870fd461efef090": {
+                "sender": "neo",
+                "sender_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "receiver": "mrtux",
+                "receiver_public_key": "06a6384e630a4d20fe2f6fa621b10cdfe9efde17dcee3eb3e8553eb10f96d287",
+                "amount": "3",
+                "timestamp": "03/20/2023, 23:24:09"
+            },
+            "d6802c8ae0e60d4a1f68fa4f0f1e62db0ec0e277389fceb543588fee4854ec5c": {
+                "sender": "mrtux",
+                "sender_public_key": "06a6384e630a4d20fe2f6fa621b10cdfe9efde17dcee3eb3e8553eb10f96d287",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": ".5",
+                "timestamp": "03/20/2023, 23:25:09"
+            },
+            "f1efa5a02702ff43d53b9d86968a9eb8f6bccadcf6fcc4f54868b2f9227587e7": {
+                "sender": "mrtux",
+                "sender_public_key": "06a6384e630a4d20fe2f6fa621b10cdfe9efde17dcee3eb3e8553eb10f96d287",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": ".02",
+                "timestamp": "03/20/2023, 23:25:30"
+            },
+            "08404b144fe79c655c269966c6117bce99f49b72fe0e7dbcb52a60901cf2bcb2": {
+                "sender": "mrtux",
+                "sender_public_key": "06a6384e630a4d20fe2f6fa621b10cdfe9efde17dcee3eb3e8553eb10f96d287",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": ".03",
+                "timestamp": "03/20/2023, 23:25:55"
+            }
+        },
+        "blockInception": "03/20/2023, 23:22:32",
+        "blockSigned": "03/20/2023, 23:26:22",
+        "hashCode": "0d0ef02d7823ffc40f54cbb90bdf7b442dd2a308ffb18c53c08947d4b4929468",
+        "previousHash": "057ad4a795840043374cf3dc231b3264c8a909b087b028a44b628e0153ab94de",
+        "nonce": "1",
+        "count": 5
+    },
+    "147d493c107223bafdaf3983e4633811b6ecc58e1460e3d79711ffc750a9bc16": {
+        "transactions": {
+            "62c38da7e78a69207b6553258476dd0cf5024184531107015914d6aba9b6c05f": {
+                "sender": "mrtux",
+                "sender_public_key": "06a6384e630a4d20fe2f6fa621b10cdfe9efde17dcee3eb3e8553eb10f96d287",
+                "receiver": "root",
+                "receiver_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "amount": ".04",
+                "timestamp": "03/20/2023, 23:26:22"
+            },
+            "fbcfcf0c20b3174059abd1cc1b768dd96e1334c505a6da816f2624713810e596": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "mrtux",
+                "receiver_public_key": "06a6384e630a4d20fe2f6fa621b10cdfe9efde17dcee3eb3e8553eb10f96d287",
+                "amount": "2",
+                "timestamp": "06/07/2023, 15:00:57"
+            },
+            "229181a08bffc52f2608975e251072122ba83b460a19c23098c0f65ba4c7dad8": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "mrtux",
+                "receiver_public_key": "06a6384e630a4d20fe2f6fa621b10cdfe9efde17dcee3eb3e8553eb10f96d287",
+                "amount": "2",
+                "timestamp": "06/07/2023, 15:01:21"
+            },
+            "a91689e90392c6f269f5f07f8fb35de82e01d06051be0712af16515b2add703c": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "mrtux",
+                "receiver_public_key": "06a6384e630a4d20fe2f6fa621b10cdfe9efde17dcee3eb3e8553eb10f96d287",
+                "amount": ".05",
+                "timestamp": "06/07/2023, 15:01:37"
+            },
+            "263bca6dac0f9d6e4bf041af67543e0d9e461fbbdf050d828441994f317cd92b": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "mrtux",
+                "receiver_public_key": "06a6384e630a4d20fe2f6fa621b10cdfe9efde17dcee3eb3e8553eb10f96d287",
+                "amount": ".25",
+                "timestamp": "06/07/2023, 15:01:57"
+            }
+        },
+        "blockInception": "03/20/2023, 23:26:22",
+        "blockSigned": "06/07/2023, 15:02:14",
+        "hashCode": "0bba9b8a1a633675e3dc2bb49de8d43376e612677d1eb3eaec93ea68753cf726",
+        "previousHash": "0d0ef02d7823ffc40f54cbb90bdf7b442dd2a308ffb18c53c08947d4b4929468",
+        "nonce": "26",
+        "count": 5
+    },
+    "4a9381ead9d5fb85944aaabea850ffb028310cfc3982cc7cc1a89ab00772e244": {
+        "transactions": {
+            "bb1e1395c612b48c7a7ea4f09e4ac21adf2a4cfb7be4eb2c5b3188dc4de2247f": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "mrtux",
+                "receiver_public_key": "06a6384e630a4d20fe2f6fa621b10cdfe9efde17dcee3eb3e8553eb10f96d287",
+                "amount": ".1",
+                "timestamp": "06/07/2023, 15:02:14"
+            },
+            "449b5d05be9c17f712968fc89b572dabdf7fe4bcd94b4acb27e498d5b580155b": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "neo",
+                "receiver_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "amount": "6",
+                "timestamp": "07/23/2025, 16:17:37"
+            },
+            "98e70921d2f3ae987209890ff7d198c2134779ed0c7803437886df95b3cacddf": {
+                "sender": "root",
+                "sender_public_key": "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2",
+                "receiver": "neo",
+                "receiver_public_key": "b1cb5b3d929db848c3c5ea567e7808d1e6bc46590f5aedbcfab502ccc7729fb9",
+                "amount": "4",
+                "timestamp": "12/16/2025, 13:02:51"
+            }
+        },
+        "blockInception": "06/07/2023, 15:02:14",
+        "blockSigned": "not signed yet",
+        "hashCode": "not signed",
+        "previousHash": "0bba9b8a1a633675e3dc2bb49de8d43376e612677d1eb3eaec93ea68753cf726",
+        "nonce": "0",
+        "count": 3
+    }
+}

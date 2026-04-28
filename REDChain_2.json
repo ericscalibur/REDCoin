@@ -1,0 +1,165 @@
+{
+    "GENESISBLOCK": {
+        "transactions": {
+            "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b": {
+                "sender": "root",
+                "sender_public_key": "0000000000000000000000000000000000000000000000000000000000000000",
+                "receiver": "satoshi",
+                "receiver_public_key": "04678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5f",
+                "amount": 50.0,
+                "fee": 0.0,
+                "timestamp": "2009-01-03 18:15:05"
+            }
+        },
+        "blockInception": "2009-01-03 18:15:05.000000",
+        "blockSigned": "2009-01-03 18:15:05",
+        "hashCode": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "2083236893",
+        "count": 1,
+        "difficulty": 2,
+        "merkleRoot": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "message": "The Times 03/Jan/2009 Chancellor on brink of second bailout for banks"
+    },
+    "6c573528d5aa61eec2d6426bd68dd3b583d91097dad4a696cc497bd8c0f35fba": {
+        "transactions": {
+            "42aa35eb7bef23a7224f1e7c0c33b47b8ce369fbe974a0f06f11f5a733bb32c3": {
+                "sender": "satoshi",
+                "sender_public_key": "04678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5f",
+                "receiver": "spongebob",
+                "receiver_public_key": "f487e36ba6e9211ddba0e01627c5e6326a7396a4e4b5e2e01b8ae9a9b39b443d",
+                "amount": 2.0,
+                "fee": 0.01,
+                "timestamp": "02/09/2026, 22:33:11"
+            }
+        },
+        "blockInception": "2026-02-09 22:32:58.279119",
+        "blockSigned": "02/09/2026, 22:33:38",
+        "hashCode": "00b6a105eae85a1863745f5c62c5f32cc2e317515cb7db743b2169dfcbdd85b4",
+        "previousHash": "000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+        "nonce": "436",
+        "count": 1,
+        "difficulty": 2,
+        "merkleRoot": "1be2150f5adec0f0dc8579a0c67871a4c6e726507725a53bba9972774e528756"
+    },
+    "782fe3b69b51396ab49ff5c841c9cdb5083bb848f32c2ff736a598f822432639": {
+        "transactions": {
+            "43853d52c7b69d8030908834d5dfe89e9e415a79bd0267e85395856b0ff97d73": {
+                "sender": "satoshi",
+                "sender_public_key": "04678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5f",
+                "receiver": "spongebob",
+                "receiver_public_key": "f487e36ba6e9211ddba0e01627c5e6326a7396a4e4b5e2e01b8ae9a9b39b443d",
+                "amount": 2.6,
+                "fee": 0.01,
+                "timestamp": "02/09/2026, 22:45:49"
+            },
+            "ee4f29df1b047a4ba2a53699d3e6fc6da14df07b9acde36d930e061ca2591101": {
+                "sender": "satoshi",
+                "sender_public_key": "04678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5f",
+                "receiver": "spongebob",
+                "receiver_public_key": "f487e36ba6e9211ddba0e01627c5e6326a7396a4e4b5e2e01b8ae9a9b39b443d",
+                "amount": 3.3,
+                "fee": 0.01,
+                "timestamp": "02/09/2026, 22:46:32"
+            }
+        },
+        "blockInception": "2026-02-09 22:45:36.288963",
+        "blockSigned": "02/09/2026, 22:47:32",
+        "hashCode": "00ec9080ad776d9d2061955ef405372c714dde43370f8bb92417f6ef86f2aedb",
+        "previousHash": "00b6a105eae85a1863745f5c62c5f32cc2e317515cb7db743b2169dfcbdd85b4",
+        "nonce": "302",
+        "count": 2,
+        "difficulty": 2,
+        "merkleRoot": "d990bd3b5344a3a567a18f1307b1491cb084eeef232d5a3cd10d33a893a36c2b"
+    },
+    "34075993dbac884f6c725d7bf349a540ec477ab85ef8347c85c1402dfad3c687": {
+        "transactions": {
+            "2c25f79cff8eb7febd4cbddb81839a201039a9dadf3263a38b301e20905bb782": {
+                "sender": "satoshi",
+                "sender_public_key": "04678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5f",
+                "receiver": "spongebob",
+                "receiver_public_key": "f487e36ba6e9211ddba0e01627c5e6326a7396a4e4b5e2e01b8ae9a9b39b443d",
+                "amount": 4.4,
+                "fee": 0.01,
+                "timestamp": "02/09/2026, 22:57:01"
+            },
+            "coinbase_34075993dbac884f6c725d7bf349a540ec477ab85ef8347c85c1402dfad3c687_1770699440": {
+                "sender": "coinbase",
+                "sender_public_key": "0000000000000000000000000000000000000000000000000000000000000000",
+                "receiver": "spongebob",
+                "receiver_public_key": "f487e36ba6e9211ddba0e01627c5e6326a7396a4e4b5e2e01b8ae9a9b39b443d",
+                "amount": 50.0,
+                "fee": 0.0,
+                "timestamp": "02/09/2026, 22:57:20"
+            }
+        },
+        "blockInception": "2026-02-09 22:56:50.447697",
+        "blockSigned": "02/09/2026, 22:57:20",
+        "hashCode": "00db0c04eb6979edff1ca9801d0d34fe9278227c59dff79fac9b051da6904e71",
+        "previousHash": "00ec9080ad776d9d2061955ef405372c714dde43370f8bb92417f6ef86f2aedb",
+        "nonce": "63",
+        "count": 2,
+        "difficulty": 2,
+        "merkleRoot": "9e58c93473fe5f66b72721bf72d978838b465471429d8008241824ba7c184df8"
+    },
+    "7606aba5e6483e2a1729f6c17f63ebb85d760003b5c6f4469798623377593518": {
+        "transactions": {
+            "cbb044403bf29d809d1fb71135e275fc47ced2b7c7d1fa0cdb876119e379f722": {
+                "sender": "satoshi",
+                "sender_public_key": "04678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5f",
+                "receiver": "spongebob",
+                "receiver_public_key": "f487e36ba6e9211ddba0e01627c5e6326a7396a4e4b5e2e01b8ae9a9b39b443d",
+                "amount": 5.1,
+                "fee": 0.01,
+                "timestamp": "02/09/2026, 23:05:24"
+            },
+            "coinbase_7606aba5e6483e2a1729f6c17f63ebb85d760003b5c6f4469798623377593518_1770699932": {
+                "sender": "coinbase",
+                "sender_public_key": "0000000000000000000000000000000000000000000000000000000000000000",
+                "receiver": "satoshi",
+                "receiver_public_key": "04678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5f",
+                "amount": 50.0,
+                "fee": 0.0,
+                "timestamp": "02/09/2026, 23:05:32"
+            }
+        },
+        "blockInception": "2026-02-09 23:05:04.370458",
+        "blockSigned": "02/09/2026, 23:05:32",
+        "hashCode": "00431c5d766a233d827575a8c8904d602fa0036e2668eed097beec317fa2ff96",
+        "previousHash": "00db0c04eb6979edff1ca9801d0d34fe9278227c59dff79fac9b051da6904e71",
+        "nonce": "84",
+        "count": 2,
+        "difficulty": 2,
+        "merkleRoot": "a47f4b1543fa82332c5984b10fd3a98b00feb4d3e56e4259fb503a59f6b8102e"
+    },
+    "0bc2ca40a3591aca9021c8b54aaaba24f34f931ffcc8e8d3cfa74d9bfd79f827": {
+        "transactions": {
+            "0104f04dabafdd5a023f99f837c5344d991cd96cf1729242bee2f2cb9625689e": {
+                "sender": "satoshi",
+                "sender_public_key": "04678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5f",
+                "receiver": "spongebob",
+                "receiver_public_key": "f487e36ba6e9211ddba0e01627c5e6326a7396a4e4b5e2e01b8ae9a9b39b443d",
+                "amount": 2.12,
+                "fee": 0.01,
+                "timestamp": "02/09/2026, 23:08:48"
+            },
+            "coinbase_0bc2ca40a3591aca9021c8b54aaaba24f34f931ffcc8e8d3cfa74d9bfd79f827_1770700148": {
+                "sender": "coinbase",
+                "sender_public_key": "0000000000000000000000000000000000000000000000000000000000000000",
+                "receiver": "spongebob",
+                "receiver_public_key": "f487e36ba6e9211ddba0e01627c5e6326a7396a4e4b5e2e01b8ae9a9b39b443d",
+                "amount": 50.0,
+                "fee": 0.0,
+                "timestamp": "02/09/2026, 23:09:08"
+            }
+        },
+        "blockInception": "2026-02-09 23:08:32.829616",
+        "blockSigned": "02/09/2026, 23:09:08",
+        "hashCode": "00097a27adeaa8f750d18bdae8ca00511d44a8cb311a44fd19b5261f15ff4925",
+        "previousHash": "00431c5d766a233d827575a8c8904d602fa0036e2668eed097beec317fa2ff96",
+        "nonce": "2387",
+        "count": 2,
+        "difficulty": 3,
+        "merkleRoot": "c529e3e84a4f44823f121b086e673afc87b1477b18d5a79ebf54fc8bb67c926d"
+    }
+}

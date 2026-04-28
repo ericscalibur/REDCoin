@@ -1,0 +1,6 @@
+# REDCoin
+REDCoin blockchain
+
+OPEN TERMINAL AND RUN THE FOLLOWING COMMAND:
+
+python3 REDCoin.py

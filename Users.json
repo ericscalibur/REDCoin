@@ -1,0 +1,12 @@
+{
+    "jeremiah": {
+        "publickey": "67732aff7ed2c26b2ee5399ae7fc43e07ac1e1669a3fc29d5de59e3f517f8904",
+        "privatekey": "158a749895d9d31f4df9ed9094547653e07143693f879666bf1e392738dc216b",
+        "REDCoin": 10.990000000000002
+    },
+    "neo": {
+        "publickey": "f1a7e85868292a7b89c60f11c43e4616dc942ed7eacf31bf8cab9a06a01282cb",
+        "privatekey": "bf6ab8cbe840af37169e6898554ab205456b2cf1604241985971bc0a6409c760",
+        "REDCoin": 89.0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "GENESISBLOCK": {
+        "transactions": {
+            "coinbase_GENESISBLOCK_1770765581": {
+                "sender": "coinbase",
+                "sender_public_key": "0000000000000000000000000000000000000000000000000000000000000000",
+                "receiver": "jeremiah",
+                "receiver_public_key": "67732aff7ed2c26b2ee5399ae7fc43e07ac1e1669a3fc29d5de59e3f517f8904",
+                "amount": 50.0,
+                "fee": 0.0,
+                "timestamp": "02/10/2026, 17:19:41"
+            }
+        },
+        "blockInception": "2009-01-03 18:15:05.000000",
+        "blockSigned": "02/10/2026, 17:19:41",
+        "hashCode": "0039c62be54537a5079577b87ec71360ca709be253ff2f7dbbe6338fb2574063",
+        "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "211",
+        "count": 1,
+        "difficulty": 2,
+        "merkleRoot": "437a244b009ed0c8ca8365b7046c5d6b359a9fa10d4cfe364828ad0a53ba3183",
+        "message": "False weights are an abomination for the lord",
+        "currency_name": "Trueweight",
+        "ticker_symbol": "TRW"
+    },
+    "85589cdf0428dfbd0fbad4857cda170325ff88d6996147fee3d45acb7525d219": {
+        "transactions": {
+            "da011bb781bde5ddb17933dc05495cd350410511ac65a6b69a9fd1ef239cc8d8": {
+                "sender": "jeremiah",
+                "sender_public_key": "67732aff7ed2c26b2ee5399ae7fc43e07ac1e1669a3fc29d5de59e3f517f8904",
+                "receiver": "neo",
+                "receiver_public_key": "f1a7e85868292a7b89c60f11c43e4616dc942ed7eacf31bf8cab9a06a01282cb",
+                "amount": 39.0,
+                "fee": 0.01,
+                "timestamp": "02/10/2026, 17:21:00"
+            },
+            "coinbase_85589cdf0428dfbd0fbad4857cda170325ff88d6996147fee3d45acb7525d219_1770765694": {
+                "sender": "coinbase",
+                "sender_public_key": "0000000000000000000000000000000000000000000000000000000000000000",
+                "receiver": "neo",
+                "receiver_public_key": "f1a7e85868292a7b89c60f11c43e4616dc942ed7eacf31bf8cab9a06a01282cb",
+                "amount": 50.0,
+                "fee": 0.0,
+                "timestamp": "02/10/2026, 17:21:34"
+            }
+        },
+        "blockInception": "2026-02-10 17:20:41.697893",
+        "blockSigned": "02/10/2026, 17:21:34",
+        "hashCode": "00c78f5cda62a8957c8df818b318c015260e5fe2829d8e19410fe0047b10bf44",
+        "previousHash": "0039c62be54537a5079577b87ec71360ca709be253ff2f7dbbe6338fb2574063",
+        "nonce": "74",
+        "count": 2,
+        "difficulty": 2,
+        "merkleRoot": "8e4ddce9df7a4e8ba0ae4fb400a8812c06f4be9f7c0125e0635c50cb1aa42704"
+    }
+}
